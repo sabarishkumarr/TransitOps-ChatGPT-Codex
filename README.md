@@ -1,49 +1,137 @@
-TransitOps — Intelligent Fleet Command Center
-TransitOps is a full-stack, Next.js-powered command center designed for modern logistics operations. It enforces complex business rules natively and provides managers with real-time operational costs, utilisation, and fleet ROI analytics.
+# 🚚 TransitOps — Intelligent Fleet Command Center
 
-Role-Specific Workspaces & Strict RBAC
-TransitOps contains 4 distinct workspaces, sharing a single database and operational truth. Security is strictly enforced server-side.
+> A modern enterprise fleet management platform built for the OpenAI ChatGPT Codex Hackathon.
 
-Fleet Manager (manager@transitops.com)
+TransitOps is a full-stack fleet operations platform that replaces spreadsheets, paper records, and disconnected workflows with a centralized command center.
 
-Dashboard: Fleet Health & Analytics
-Full visibility of fleet health, costs, ROI, and maintenance.
-Permissions: Manage Vehicles, Drivers, Maintenance, view Expenses.
-Dispatcher (dispatcher@transitops.com)
+Built with **Next.js 15**, **TypeScript**, **Prisma**, and **Tailwind CSS**, the platform enables organizations to manage their complete fleet lifecycle through secure role-based dashboards, real-time analytics, automated dispatch workflows, compliance tracking, maintenance management, and financial intelligence.
 
-Dashboard: Dispatch Command Center
-Main KPIs: Available Vehicles, Dispatch-Ready Drivers, Draft/Active Trips, Blockers.
-Permissions: Create, dispatch, complete, and cancel trips. No vehicle registration, maintenance editing, or financial adjustments allowed.
-Safety Officer (safety@transitops.com)
+---
 
-Dashboard: Driver Compliance & Safety
-Main KPIs: Valid/Expired Licences, Suspended Drivers, Compliance Alert Queue.
-Permissions: Manage driver compliance, licences, safety scores, and status. No financial or vehicle registration access allowed.
-Financial Analyst (finance@transitops.com)
+## ✨ Highlights
 
-Dashboard: Fleet Financial Intelligence
-Main KPIs: Operational Costs, Fuel, Maintenance, Revenue, ROI, Cost/km.
-Permissions: Add/view fuel and expense logs, export CSV reports. Read-only view for vehicles, drivers, trips, and maintenance.
-Password for all demo accounts: password
+- 🔐 Enterprise Role-Based Access Control (RBAC)
+- 🚚 Complete Fleet Management System
+- 👨‍✈️ Driver & Compliance Management
+- 📍 Intelligent Trip Dispatch Workflow
+- 🛠 Preventive Maintenance Tracking
+- ⛽ Fuel & Expense Management
+- 💰 Financial Dashboard & Fleet ROI
+- 📊 Real-Time Operational Analytics
+- 📁 CSV Report Export
+- ⚡ Built with Next.js Server Actions
+- 🌙 Modern Dark UI
 
-Technologies Used
-Next.js 15 (App Router, Server Actions)
-TypeScript
-Tailwind CSS & Lucide Icons (Dark Mode Default)
-Prisma ORM + SQLite (for local portability)
-CSV Generation API route
-Quick Start (Local Setup)
-Install Dependencies
+---
 
+## 🏗 Architecture
+
+```
+Users
+   │
+   ▼
+Next.js 15 App Router
+   │
+Server Actions
+   │
+Prisma ORM
+   │
+SQLite Database
+   │
+Real-Time Dashboards
+```
+
+---
+
+## 🎯 Problem Statement
+
+Fleet operations still rely on fragmented spreadsheets, manual dispatching, paper records, and disconnected systems.
+
+This leads to:
+
+- Delayed dispatch decisions
+- Poor fleet utilization
+- Compliance risks
+- High maintenance costs
+- Limited financial visibility
+- Manual operational errors
+
+TransitOps centralizes every fleet operation into a single intelligent platform with secure access for every department.
+
+---
+
+## 🚀 Key Features
+
+✔ Fleet Management
+
+✔ Driver Management
+
+✔ Trip Dispatch
+
+✔ Vehicle Maintenance
+
+✔ Compliance Monitoring
+
+✔ Fuel Logs
+
+✔ Expense Tracking
+
+✔ Financial Dashboard
+
+✔ Fleet ROI Analytics
+
+✔ CSV Export
+
+✔ Real-Time Dashboards
+
+✔ Secure Authentication
+
+✔ Role-Based Access Control
+
+---
+
+
+
+
+---
+
+## 🛠 Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| Next.js 15 | Frontend & Server Actions |
+| TypeScript | Type Safety |
+| Tailwind CSS | UI Design |
+| Prisma ORM | Database ORM |
+| SQLite | Local Database |
+| Lucide Icons | Icon System |
+
+---
+
+## 🚀 Local Setup
+
+```bash
 npm install
-Initialize Database (Creates SQLite DB in prisma/dev.db)
 
 npx prisma db push
-Generate Client & Seed Demo Data
 
 npx prisma generate
+
 npx tsx prisma/seed.ts
-Start Development Server
 
 npm run dev
-Visit http://localhost:3000 to access the application.
+```
+
+Open:
+
+http://localhost:3000
+
+---
+
+## 👨‍💻 Developer
+
+**R. Sabarish Kumar**
+
+Chennai Institute of Technology
+
+Developed for the **OpenAI ChatGPT Codex Hackathon 2026**.
