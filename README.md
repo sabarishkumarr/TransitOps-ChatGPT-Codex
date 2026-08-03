@@ -1,4 +1,4 @@
-# 🚚 TransitOps — Intelligent Fleet Command Center
+# TransitOps — Intelligent Fleet Command Center
 
 > A modern enterprise fleet management platform built for the OpenAI ChatGPT Codex Hackathon.
 
@@ -8,23 +8,23 @@ Built with **Next.js 15**, **TypeScript**, **Prisma**, and **Tailwind CSS**, the
 
 ---
 
-## ✨ Highlights
+##  Highlights
 
-- 🔐 Enterprise Role-Based Access Control (RBAC)
-- 🚚 Complete Fleet Management System
-- 👨‍✈️ Driver & Compliance Management
-- 📍 Intelligent Trip Dispatch Workflow
-- 🛠 Preventive Maintenance Tracking
-- ⛽ Fuel & Expense Management
-- 💰 Financial Dashboard & Fleet ROI
-- 📊 Real-Time Operational Analytics
-- 📁 CSV Report Export
-- ⚡ Built with Next.js Server Actions
-- 🌙 Modern Dark UI
+- Enterprise Role-Based Access Control (RBAC)
+-  Complete Fleet Management System
+-  Driver & Compliance Management
+-  Intelligent Trip Dispatch Workflow
+-  Preventive Maintenance Tracking
+-  Fuel & Expense Management
+-  Financial Dashboard & Fleet ROI
+-  Real-Time Operational Analytics
+-  CSV Report Export
+-  Built with Next.js Server Actions
+-  Modern Dark UI
 
 ---
 
-## 🏗 Architecture
+## Architecture
 
 ```
 Users
@@ -43,7 +43,7 @@ Real-Time Dashboards
 
 ---
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Fleet operations still rely on fragmented spreadsheets, manual dispatching, paper records, and disconnected systems.
 
@@ -60,7 +60,7 @@ TransitOps centralizes every fleet operation into a single intelligent platform 
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 ✔ Fleet Management
 
@@ -108,7 +108,7 @@ TransitOps centralizes every fleet operation into a single intelligent platform 
 
 ---
 
-## 🚀 Local Setup
+##  Local Setup
 
 ```bash
 npm install
@@ -128,7 +128,7 @@ http://localhost:3000
 
 ---
 
-## 👨‍💻 Developer
+##  Developer
 
 **R. Sabarish Kumar**
 
